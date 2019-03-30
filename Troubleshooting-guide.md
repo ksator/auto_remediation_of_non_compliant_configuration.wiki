@@ -52,6 +52,10 @@ Run these commands to validate master <-> minion communication
 docker exec -it master salt minion1 test.ping
 docker exec -it master salt "minion1" cmd.run "more /etc/salt/minion"
 ```
+Run these commands to validate master <-> proxies communication
+```
+docker exec -it master salt 'vMX*' test.ping
+```
 Run these commands to validate master <-> proxies <-> junos devices communication
 ```
 docker exec -it master salt 'vMX*' junos.cli 'show chassis hardware'
