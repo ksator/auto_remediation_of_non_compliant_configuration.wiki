@@ -65,3 +65,11 @@ to watch the event bus, start a shell session on the master and run this command
 docker exec -it master bash
 salt-run state.event pretty=True
 ```
+## JSNAPy
+
+Run these commands 
+``` 
+docker exec -it master jsnapy --version
+docker exec -it master more /etc/jsnapy/testfiles/test_telnet.yml
+```
+
