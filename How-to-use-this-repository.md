@@ -27,10 +27,10 @@ Verify
 
 To start a shell session in a container, run one of these commands:
 ```
-$ make master-cli
+make master-cli
 ```
 ```
-$ make minion-cli
+make minion-cli
 ```
 
 ### Stop the demo
