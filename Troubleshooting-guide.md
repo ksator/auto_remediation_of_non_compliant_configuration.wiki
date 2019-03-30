@@ -35,13 +35,13 @@ Run this command to list the keys accepted by the master
 ```
 docker exec -it master salt-key -L
 ```
-Run this command to validate minion configuration 
-```
-docker exec -it minion1 more /etc/salt/minion
-```
 Run this command to validate master configuration
 ```
 docker exec -it master more /etc/salt/master
+```
+Run this command to validate minion configuration 
+```
+docker exec -it minion1 more /etc/salt/minion
 ```
 Run this command to validate proxy configuration 
 ```
