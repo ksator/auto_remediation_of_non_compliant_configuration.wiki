@@ -86,6 +86,7 @@ jcluser@vMX1> show configuration | compare rollback 1
 [edit system services]
 -    telnet;
 ```
+So, in few seconds only, the new issue has been automatically detected, reported, and fixed  
 
 ## Use the Makefile to start a shell session in a container
 
