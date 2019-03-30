@@ -39,6 +39,10 @@ Run this command to validate master configuration
 ```
 docker exec -it master more /etc/salt/master
 ```
+Run this command to check the other salt files on the master (pillar, runner, ...)
+```
+docker exec -it master ls /srv/
+```
 Run this command to validate minion configuration 
 ```
 docker exec -it minion1 more /etc/salt/minion
