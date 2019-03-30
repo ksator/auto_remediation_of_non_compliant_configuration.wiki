@@ -64,10 +64,11 @@ commit complete
 Exiting configuration mode
 ```
 
-SaltStack received the syslog commit message, and runs a JSNAPy test to audit the new Junos configuration.
-telnet is not allowed. The new Junos configuration is not compliant with the JSNAPy rules.  
-SaltStack updates the ticketing system (Request Tracker) to report this issue, and SaltStack fixes this issue, and reports this new activity on the ticketing system. 
-The ticket id is indicated in the Junos commit message.
+SaltStack received the syslog commit message, and runs a JSNAPy test to audit the new Junos configuration.  
+Telnet is not allowed. The new Junos configuration is not compliant with the JSNAPy rules.  
+SaltStack updates the ticketing system (Request Tracker) to report this issue.  
+Then, SaltStack fixes this issue, and reports this new activity on the ticketing system.   
+The ticket id is indicated in the Junos commit message.  
 
 ```
 jcluser@vMX1> show system commit
