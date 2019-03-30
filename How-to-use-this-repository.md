@@ -20,6 +20,9 @@ make up
 ```
 Verify
 ```
+docker-compose ps
+docker ps
+docker images
 ```
 
 ```
