@@ -67,7 +67,12 @@ Exiting configuration mode
 SaltStack received the syslog commit message, and runs a JSNAPy test to audit the new Junos configuration.  
 Telnet is not allowed. The new Junos configuration is not compliant with the JSNAPy rules.  
 SaltStack updates the ticketing system (Request Tracker) to report this issue.  
+
+![RT-new-ticket.png](RT-new-ticket.png)  
+
 Then, SaltStack fixes this issue, and reports this new activity on the ticketing system.   
+![RT-ticket-update.png](RT-ticket-update.png)  
+
 The ticket id is indicated in the Junos commit message.  
 
 ```
