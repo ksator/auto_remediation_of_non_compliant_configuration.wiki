@@ -1,4 +1,6 @@
-### install these dependencies on the Ubuntu host
+You will need one Ubuntu VM and Junos devices.  
+
+### install these dependencies on the Ubuntu VM
 ```
 sudo apt-get update
 sudo apt-get install python-pip -y
@@ -8,7 +10,7 @@ pip install pyyaml jinja2
 pip list
 ```
 
-### install docker on the Ubuntu host
+### install docker on the Ubuntu VM
 
 Check if Docker is already installed 
 ```
@@ -81,7 +83,7 @@ $ docker --version
 Docker version 18.03.1-ce, build 9ee9f40
 ```
 
-### install docker-compose on the Ubuntu host
+### install docker-compose on the Ubuntu VM
 
 ```
 sudo curl -L https://github.com/docker/compose/releases/download/1.22.0/docker-compose-$(uname -s)-$(uname -m) -o /usr/local/bin/docker-compose
