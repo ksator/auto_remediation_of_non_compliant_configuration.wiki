@@ -97,7 +97,7 @@ make master-cli
 make minion-cli
 ```
 
-## Use the Makefile tp stop the setup
+## Use the Makefile to stop the setup
 
 Run this command to stop docker containers, remove docker containers, remove docker network
 ```
