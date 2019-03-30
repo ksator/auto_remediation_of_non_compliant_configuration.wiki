@@ -1,6 +1,4 @@
-## requirements on the Ubuntu host
-
-### install these dependencies
+### install these dependencies on the Ubuntu host
 ```
 sudo apt-get update
 sudo apt-get install python-pip -y
@@ -10,7 +8,7 @@ pip install pyyaml jinja2
 pip list
 ```
 
-### install docker 
+### install docker on the Ubuntu host
 
 Check if Docker is already installed 
 ```
@@ -83,7 +81,7 @@ $ docker --version
 Docker version 18.03.1-ce, build 9ee9f40
 ```
 
-### install docker-compose 
+### install docker-compose on the Ubuntu host
 
 ```
 sudo curl -L https://github.com/docker/compose/releases/download/1.22.0/docker-compose-$(uname -s)-$(uname -m) -o /usr/local/bin/docker-compose
