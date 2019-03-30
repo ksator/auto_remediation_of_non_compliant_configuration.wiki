@@ -18,20 +18,31 @@ Run this command to generate SaltStack files, instantiate a docker network and d
 ```
 make up
 ```
-Verify
+Run these commands to verify 
 ```
 docker-compose ps
 docker ps
 docker images
 ```
+Run this commands to validate master <-> proxies <-> junos devices communication
+```
+docker exec -it master salt -G 'os_family:junos' junos.cli "show version"
+```
+
+## Configure the Junos devices 
+
+Run this command to configure the Junos devices with the host-name and the syslog server indicated in the [variables.yml](https://github.com/ksator/auto_remediation_of_non_compliant_configuration/blob/master/variables.yml) file  
 
 ```
 docker exec -it master salt -G 'os_family:junos' state.apply syslog
 ```
+Run these command to verify
 ```
 docker exec -it master salt -G 'os_family:junos' junos.cli "show configuration system host-name"
 docker exec -it master salt -G 'os_family:junos' junos.cli "show configuration system syslog"
 ```
+
+## Run the demo
 
 ## Use the Makefile to start a shell session in a container
 
