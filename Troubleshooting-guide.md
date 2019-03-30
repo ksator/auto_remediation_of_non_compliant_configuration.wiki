@@ -54,11 +54,11 @@ docker exec -it master salt "minion1" cmd.run "more /etc/salt/minion"
 ```
 Run these commands to validate master <-> proxies communication
 ```
-docker exec -it master salt 'vMX*' test.ping
+docker exec -it master salt -G 'os_family:junos' test.ping
 ```
 Run these commands to validate master <-> proxies <-> junos devices communication
 ```
-docker exec -it master salt 'vMX*' junos.cli 'show chassis hardware'
+docker exec -it master salt -G 'os_family:junos' junos.cli "show version"
 ```
 to watch the event bus, start a shell session on the master and run this command:
 ```
