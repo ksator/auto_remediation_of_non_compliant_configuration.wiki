@@ -16,11 +16,8 @@ There is a [Makefile](https://github.com/ksator/auto_remediation_of_non_complian
 
 Run this command to: 
 - generate SaltStack files
-- Instantiate a docker network and docker containers
- - Request Tracker
- - SaltStack master
- - SaltStack minion
-- Start SaltStack services (master and minion) and daemons (one proxy for each Junos device)   
+- Instantiate a docker network and docker containers (Request Tracker, SaltStack master, SaltStack minion)
+- Start SaltStack services (master, minion) and daemons (one proxy for each Junos device)   
 ```
 make up
 ```
