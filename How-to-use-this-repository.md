@@ -12,9 +12,9 @@ vi variables.yml
 ```
 ## Use the Makefile 
 
-### Start the demo
-
 There is a [Makefile](https://github.com/ksator/auto_remediation_of_non_compliant_configuration/blob/master/Makefile) at the root of the repository 
+
+### Start the demo
 
 Run this command to generate SaltStack files, instantiate a docker network and docker containers (Request Tracker, SaltStack master, SaltStack minion), start SaltStack services (master, minion) and daemons (one proxy for each Junos device)   
 ```
