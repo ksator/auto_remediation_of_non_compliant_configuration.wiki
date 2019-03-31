@@ -44,9 +44,10 @@ docker exec -it master salt -G 'os_family:junos' junos.cli "show configuration s
 
 ## Run the demo
 
+
 configure telnet on a Junos device
 ```
-$ ssh 100.123.1.0
+$ ssh jcluser@100.123.1.0
 Password:
 Last login: Sat Mar 30 13:44:53 2019 from 100.123.35.0
 --- JUNOS 17.4R1-S2.2 Kernel 64-bit  JNPR-11.0-20180127.fdc8dfc_buil
@@ -65,13 +66,13 @@ Exiting configuration mode
 ```
 
 SaltStack received the syslog commit message, and runs a JSNAPy test to audit the new Junos configuration.  
-Telnet is not allowed. The new Junos configuration is not compliant with the JSNAPy rules.  
+Telnet is not allowed. The new Junos configuration is not compliant with the JSNAPy rules. The JSNAPy test fails.  
 SaltStack updates the ticketing system (Request Tracker) to report this issue.  
 
-![RT-new-ticket.png](https://github.com/ksator/auto_remediation_of_non_compliant_configuration/blob/master/RT-new-ticket.png)  
+![RT-new-ticket.png](RT-new-ticket.png)  
 
 Then, SaltStack fixes this issue, and reports this new activity on the ticketing system.   
-![RT-ticket-update.png](https://github.com/ksator/auto_remediation_of_non_compliant_configuration/blob/master/RT-ticket-update.png)  
+![RT-ticket-update.png](RT-ticket-update.png)  
 
 The ticket id is indicated in the Junos commit message.  
 
@@ -86,7 +87,8 @@ jcluser@vMX1> show configuration | compare rollback 1
 [edit system services]
 -    telnet;
 ```
-So, in few seconds only, the new issue has been automatically detected, reported, and fixed  
+
+**So, in few seconds only, the new issue has been automatically detected, reported, and fixed**  
 
 ## Use the Makefile to start a shell session in a container
 
