@@ -1,3 +1,5 @@
+This wiki is deprecated. The documentation is now available on https://auto-remediation-of-non-compliant-junos-configuration.readthedocs.io/en/latest/ 
+
 Welcome to the repository wiki!
 
 This repository is about **auto remediation** of non compliant configuration  
